@@ -4,7 +4,7 @@ Welcome to the Open211California wiki!
 |+
 ||County||211 website||data or data policy web page||Funding Agency||Can download services database?||
 |-
-||Sacramento||http://211sacramento.org||http://www.211sacramento.org/211/for-agencies/data-services/||Community Link Capital Region||No||
+||Sacramento||http://211sacramento.org||http://www.211sacramento.org/211/for-agencies/data-services/||Community Link Capital Region, under Goodwill Sacramento & Northern Nevada||No||
 |-
 ||Nevada||http://211nevadacounty.org||
 |}
